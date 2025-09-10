@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(to bottom, #4d0000, #000);
+  font-family: Arial, sans-serif;
+}
+
+iframe {
+  width: 900px;
+  height: 500px;
+  border: none;
+  border-radius: 40px;
+}
+
+.btn-voltar {
+  background-color: #4d0000;
+  color: white;
+  text-decoration: none;
+  padding: 12px 40px;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-voltar:hover {
+  background-color: #660000;
+}
